@@ -1,0 +1,8 @@
+.sfdx/
+.sf/
+.vscode/
+.localdevserver/
+node_modules/
+.eslintcache
+*.log
+.DS_Store

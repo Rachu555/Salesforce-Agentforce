@@ -1,0 +1,11 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "name": "agentforce-customer-success-suite",
+  "namespace": "",
+  "sourceApiVersion": "62.0"
+}
